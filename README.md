@@ -59,10 +59,10 @@ Two internship periods as a **Web Penetration Testing &amp; SOC Analyst at Fifty
 ## 📄 Resume / CV
 
 <p align="center">
-<a href="https://github.com/abdo342003/abdo342003/raw/main/CV_Abdellah_ERRAOUI_Cyber_Pentest_PFE_2027_EN.pdf">
+<a href="https://github.com/abdo342003/abdo342003/raw/refs/heads/main/CV_Abdellah_ERRAOUI_Cyber_Pentest_PFE_2027_EN.pdf">
 <img src="https://img.shields.io/badge/CV%20—%20English-6C5CE7?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV in English" />
 </a>
-<a href="https://github.com/abdo342003/abdo342003/raw/main/CV_Abdellah_ERRAOUI_Cyber_Pentest_PFE_2027_FR.pdf">
+<a href="https://github.com/abdo342003/abdo342003/raw/refs/heads/main/CV_Abdellah_ERRAOUI_Cyber_Pentest_PFE_2027_FR.pdf">
 <img src="https://img.shields.io/badge/CV%20—%20Fran%C3%A7ais-6C5CE7?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV en français" />
 </a>
 </p>
