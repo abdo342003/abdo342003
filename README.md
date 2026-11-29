@@ -67,6 +67,8 @@ Two internship periods as a **Web Penetration Testing &amp; SOC Analyst at Fifty
 </a>
 </p>
 
+> **Last updated:** 29 November 2026 — regenerated from the current gate-validated HTML sources.
+
 ---
 
 ## 🚀 Featured Projects
